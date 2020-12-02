@@ -1,0 +1,56 @@
+# 华为 watch gt 2e 上市时间
+
+## [华为Watch GT2e上架 4月26日正式开售 - ZNDS资讯](https://www.zhihu.com/topic/21349805/top-answers) 
+
+4月18日3月26日,华为海外发布会正式发布了华为P40/Pro/Pro+手机,同时还推出了华为Watch GT 2e新品。目前这款...
+## [华为Watch GT 2e正式发布 两周续航支持百种运动类型...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+3月26日【CNMO新闻】北京时间3月26日晚,华为在巴黎召开P40系列新品线上发布会,为全球用户带来了年...
+## [华为Watch GT 2e即将在上市 - 互联网分析沙龙](https://www.zhihu.com/topic/21349805/top-answers) 
+
+5月4日华为将在印度推出一款新的智能手表。智能手表被称为华为手表GT 2e,已在发布前在Flipkart上发...
+## [HUAWEI WATCH GT 2e参数 - HUAWEI WATCH GT 2e参数配置|...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+上市时间 2020年 产品类型 蓝牙手表 显示屏 ...HUAWEI WATCH GT 2e同类产品 HUAWEI WATCH GT 2...
+## [HUAWEI WATCH GT 2e - 华为官网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+HUAWEI WATCH GT 2e采用1.39英寸AMOLED高清大屏,随心搭配多款动态表盘,麒麟A1自研低功耗芯片,配合...
+## [华为watch gt2e什么时候上市 - 时间财富网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+5月6日华为watch gt2e的上市是2019年11月1日。华为WATCH GT2,即华为公司发布的智能手表。2019年双十一期间,华为Watch GT2 智能手表45秒销售1万只。
+## [如何评价华为在 4 月 23 日发布的华为 Watch GT 2e?有...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+4月23日3月 26 日华为 Watch GT2e 正式发布,外观方面改动较大,侧面旋钮改为扁平按键,腕带更加...
+## [请问GT2e什么时候上市啊 - HUAWEI WATCH GT 2/2e其他...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+4月9日首页»版块 › 智能穿戴&VR › HUAWEI WATCH GT 2/2e › ...请问GT2e什么时候上市啊回复 举报 战舞醉逍遥 独步江湖 发表于 2020-...
+## [华为Watch GT 2e正式发布 两周续航支持百种运动类型_售价](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年3月26日 【CNMO新闻】北京时间3月26日晚,华为在巴黎召开P40系列新品线上发布会,为全球用户带来了年度旗舰产品。在P40系列之外,华为还带来了华为Watch GT2全新配色栗木红以及...
+## [HUAWEI WATCH GT 2e - 华为官网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+HUAWEI WATCH GT 2e采用1.39英寸AMOLED高清大屏,随心搭配多款动态表盘,麒麟A1自研低功耗芯片,配合节电算法,带来最长两周强劲续航,新增85种自定义运动类型及15种专业...
+## [华为WATCH GT 2e 上架:两周续航,黑白红绿四色可选 - 华为,watch...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年4月17日 IT之家4月17日消息 3月26日,华为海外发布会正式发布了华为P40/Pro/Pro+手机,同时还推出了华为Watch GT 2e新品。现在,这款手表已经上架华为官方商城开启预约,4月...
+## [华为Watch GT 2e即将在上市_互联网分析沙龙](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年5月4日 华为将在印度推出一款新的智能手表。智能手表被称为华为手表GT 2e,已在发布前在Flipkart上发现。 Flipkart列表似乎已被删除。但是,该智能手表也在该公司的印度官方网...
+## [请问GT2e什么时候上市啊 - HUAWEI WATCH GT 2/2e其他 花粉俱乐部 ](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年4月9日 首页»版块 › 智能穿戴&VR › HUAWEI WATCH GT 2/2e › 请问GT2e...请问GT2e什么时候上市啊回复 举报 战舞醉逍遥 独步江湖 发表于 2020-4-9 14:...
+## [HUAWEI WATCH GT 2e参数_HUAWEI WATCH GT 2e参数配置|详细参数...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+HUAWEI WATCH GT 2e参数概览 参数 报价 点评 图片(24) 竞品对比 详细参数 基本参数 点此用更优惠的价格购买这款产品 上市时间 2020年 产品类型 蓝牙手表 ...
+## [华为Watch GT 2e智能手表发布 - 玩懂手机](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年3月30日 华为Watch GT 2e智能手表发布 玩懂手机 发布时间:03-3021:41 3月30日资讯,在2019年,华为就发布了华为Watch GT 2智能手表,华为Watch GT 2看起来更像是一款正装...
+## [华为WATCH GT 2e上架:两周续航 4月26日开卖_物联科技](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年4月18日 3月26日,华为海外发布会正式发布了华为P40/Pro/Pro+手机,同时还推出了华为Watch GT 2e新品。现在,这款手表已经上架华为官方商城开启预约,4月23日发布,4月26日开...
+## [华为发布Watch GT 2e 售价1288元_状态](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年4月23日 据了解,华为Watch GT 2e售价1288元,将于4月23日21:08开启预售,4月26日0:00正式首销。 它支持100种运动模式,包括跑酷、街舞、滑板、攀岩等极限、休闲、健身、...
+## [HUAWEI WATCH GT 2e新品上市公告_公告详情_华为商城](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年4月16日 2、100元订金预订HUAWEI WATCH GT 2e,支付尾款时,可享受尾款3期免息优惠。 【晒图评价前1000名赠时尚礼包】 1.活动时间:2020年4月26日00:00 ~ 2020年5...

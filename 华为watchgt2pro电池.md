@@ -1,0 +1,56 @@
+# 华为watchgt2pro电池
+
+## [华为Watch GT 2 Pro曝光:将采用Type - C接口充电 内置...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+8月19日据CNMO 新闻报道,华为 Watch GT 2 Pro 目前已通过大部分地区认证,有望与华为 Mate40 系...
+## [华为手表gt2电池问题 - HUAWEI WATCH 2/Pro/保时捷...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9月7日我的gt2手表电池太不经用了,里面的功能基本都关闭了,现在就当一个手表用了,9/1号充的...
+## [华为Watch GT 2 Pro 配置对比出炉:线性马达、蓝宝石玻璃](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9月13日数码博主 @看山的叔叔 今日放出了一份华为 Watch GT 2 Pro 与其他华为智能手表的配置对...
+## [...Watch GT电板GT2电芯更换 华为Watch GT手表... - 京东](https://www.zhihu.com/topic/21349805/top-answers) 
+
+华为Watch2二代手表电池 华为Watch2Pro手表电池 华为Watch GT手表电池 华为Watch GT2 46mm手表电池 ...
+## [华为WatchGT2 Pro首发鸿蒙OS系统,续航超强 - XDA智能...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9月18日华为在9月10日的时候就已经正式发布了华为 Watch GT 2 Pro,据悉华为 Watch GT 2 Pro国行版将...
+## [【图片】【荣耀特工】华为Watch GT 2 Pro手表评测【荣耀手机...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月31日【荣耀特工】华为Wa..华为发布了一款可独立通话的高端手表,华为Watch GT 2 Pro,它的售价在某网购平台达到了4250元。那么,与之前的Watch GT...
+## [华为watchGT和watch2pro哪个更好?watch2pro续航能力强吗...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2019年3月27日回答：华为 可以通过手机按键*#06#获取自己的手机识别码。若丢失之前没记住自己的手机串号,有的厂家在手机外包装盒上会有手机串号。然后报警。拿着...
+## [华为WatchGT2电量怎么查看 - 华为WATCH GT 2问答 - 天极网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2019年9月20日方法三:在华为运动健康APP手表的设备详情页中可以查看电量的百分比。
+## [华为手表GT 2 Pro承诺一些惊人的电池寿命_3D科技网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年9月2日 在智能手表的世界中,电池续航时间通常是最重要的,如果来自新泄漏的信息准确无误,华为Watch GT 2 Pro似乎非常重视这一点。 根据Wareable的一份报告(该报告在土耳其...
+## [华为WatchGT2Pro-华为WatchGT2Pro怎么样-报价参数-图片点评-天极网 ](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年9月10日 华为Watch GT 2 Pro,采用1.39英寸屏幕,选用高精领域常见的钛金属材料铸成表体,减轻表体重量,并增强耐磨度,减少磕碰损伤,表盘设计新增月相、星象、潮汐分割,可以显...
+## [...2Pro内置电池 Watch GT电板GT2电芯更换 华为Watch GT手..._京东](https://www.zhihu.com/topic/21349805/top-answers) 
+
+一炮红 华为手表Watch2Pro内置电池 Watch GT电板GT2电芯更换 华为Watch GT手表电池图片、价格、品牌样样齐全!【京东正品行货,全国配送,心动不如行动,立即购买享受...
+## [华为watchGT和watch2pro哪个更好?watch2pro续航能力强吗?_百度知道](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2019年3月27日 回答：华为 可以通过手机按键*#06#获取自己的手机识别码。若丢失之前没记住自己的手机串号,有的厂家在手机外包装盒上会有手机串号。然后报警。拿着自...
+## [华为手表gt2电池问题 - HUAWEI WATCH 2/Pro/保时捷设计晒单评测...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年9月7日 我的gt2手表电池太不经用了,里面的功能基本都关闭了,现在就当一个手表用了,9/1号充的电,到9/7号电池已经下...
+## [华为watchGT2的续航能力详解 一个月只要充两次电就行了_互联网...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2019年9月27日 花火网消息,华为在9月26号发布了新的mate30系列国行版手机以及watchGT2这款搭载麒麟A1芯片的智能手表。而该款芯片在智能手表上的首秀,对于手表的续航...
+## [华为watchgt2pro与Gt2区别-有什么不同 - 迷你手机网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+1天前 华为watchgt2pro与Gt2都是华为最新推出的手表,那么这两款手机有什么不同?区别在哪?小编为大家带来最新的手表测评对此感兴趣的小伙伴,快来看看吧。 一、参数对比...
+## [#华为WatchGT2Pro# - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 #华为WatchGT2Pro# 热门想法 校爸 2020-10-31 这款华为/HUAWEI WATCH GT 2 Pro ,蓝宝石玻璃,手表健康管理,支持两周续航专业运动 和心脏健康。在官方页面明明...
+## [【图片】【荣耀特工】华为Watch GT 2 Pro手表评测【荣耀手机吧】_百度...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 【荣耀特工】华为Wa..华为发布了一款可独立通话的高端手表,华为Watch GT 2 Pro,它的售价在某网购平台达到了4250元。那么,与之前的Watch GT 2和Watch G...
+## [华为watchgt2pro保时捷评测:规格不变,配有1.39英寸OLED面板_维森...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 华为watchgt2pro保时捷又是一款保时捷联名的新品,虽然它只是一款智能手表,但是它的功能还是非常的强大的,而且有非常的监测功能和运动模式。这些功能到底能干什么呢?我...

@@ -1,0 +1,53 @@
+# 华为watch gt2 pro ecg区别
+
+## [华为Watch GT2 pro与华为Watch GT2区别是什么,升级在哪里...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+华为Watch GT2 Pro 时尚款与运动款最大的差异在于表带。时尚款是皮质(送氟橡胶表带),运动款是橡胶...
+## [华为Watch GT2 Pro ECG款正式发布:专业高端的旗舰](https://www.zhihu.com/topic/21349805/top-answers) 
+
+原创10月30日10月30日,在华为Mate40系列中国区发布会期间,华为Watch GT2 Pro ECG款正式发布。区别于此前已经亮...
+## [华为Watch GT2 Pro ECG款正式发布:心脏健康研究的沉淀...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+11月2日10月30日,在华为Mate40系列中国区发布会期间,华为Watch GT2 Pro ECG款正式发布。区别于此前已经亮...
+## [华为Watch GT2 Pro ECG - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+如何评价华为 Watch GT2 Pro ECG 版,手表心电图采集有哪些实用场景,解决哪些问题? 写回答 0 回答4 关注 华为GT2 Pro 国行比国外官宣...
+## [华为WATCH GT2 Pro ECG款发布:用专业致敬运动健康...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日在此次发布会中,华为WATCH GT2 Pro系列(运动款、时尚款、保时捷设计款、ECG款)4款新品同步发布,而首次亮相的华为WATCH GT2 Pro ECG款无疑...
+## [如何评价华为发布 WATCH GT 2 Pro 及其 ECG 心电图款...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日顾名思义,华为 Watch GT2 Pro ECG款就是一款“具备心电图检测和心血管健康研究检测功能”的智能...
+## [华为WATCH GT2 Pro ECG款发布:用专业致敬运动健康 - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日(运动款、时尚款、保时捷设计款、ECG款)4款新品同步发布,而首次亮相的华为WATCH GT2 Pro ECG款...
+## [华为Watch GT2 Pro ECG款正式发布:专业高端的旗舰](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 10月30日,在华为Mate40系列中国区发布会期间,华为Watch GT2 Pro ECG款正式发布。区别于此前已经亮相过的华为Watch GT2 Pro及华为Watch GT2保时捷设计款,这是ECG款...
+## [华为Watch GT2 Pro ECG - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 2020 年 10 月 30 日,华为 Watch GT2 Pro ECG 款发布,获得国家食品药品监督管理局二类医疗器械注册证查看全部内容关注话题管理日志 分享 ...
+## [华为Watch GT2 pro与华为Watch GT2区别是什么,升级在哪里 - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+看看华为Watch GT2 pro与Gt2区别是什么,升级在哪里 京东红包 无门槛、全品类、可与任何优惠叠加使用,同时红包自身也可叠加使用。 1,支持Qi无线充电 ...
+## [华为Watch GT2 Pro ECG款正式发布:心脏健康研究的沉淀,成就专业...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年11月2日 10月30日,在华为Mate40系列中国区发布会期间,华为Watch GT2 Pro ECG款正式发布。区别于此前已经亮相过的华为Watch GT2 Pro及华为Watch GT2保时捷设计款,这是ECG款...
+## [华为Watch GT2 Pro ECG款正式发布:心脏健康研究的沉淀,成就专业...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 华为Watch GT2 Pro ECG款正式发布。探索更全面、更前沿的健康管理方式的尝试,标志着华为在运动健康领域的专业性更进一步,也再次领先同类产品一步。
+## [华为WATCH GT2 Pro ECG款全新亮相,拥有医疗级心电测量功能_运动](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年11月2日 发布会上,拥有长续航基因的华为WATCH GT系列高端产品线三位新成员——华为WATCH GT2 Pro、华为WATCH GT2保时捷设计款、华为WATCH GT2 Pro ECG款...
+## [华为WATCH GT2 Pro ECG款发布:用专业致敬运动健康 - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 10月30日,华为Mate 40系列国内发布会如期而至。在此次发布会中,华为WATCH GT2 Pro系列(运动款、时尚款、保时捷设计款、ECG款)4款新品同步发布,而首次亮相的华为...
+## [用专业心率带对比华为Watch GT2 Pro,值不值得买?_智能手表_什么...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 跑步这样的有氧运动来说PPG的检测方式是可以满足的,但是对于一些高强度的无氧运动和HIIT就会有些乏力了,华为Watch GT2 Pro 的ECG版本可以解决这个问题,关于ECG后面...
+## [华为WATCH GT2 Pro ECG款发布:新增心电采集和血管健康检测_凤凰网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 此外,301医院基于华为WATCH GT2 Pro ECG款高性能ECG传感器,发起心脏健康研究,通过详细记录心电信号的图形,发现房颤、早搏(室早、房早)等心脏节律异常状况,帮助用户...
+## [和GT2Pro运动款的区别-HUAWEI Watch GT 2 Pro(ECG款)-ZOL问答](https://www.zhihu.com/topic/21349805/top-answers) 
+
+HUAWEI WATCH GT 2 Pro 华为手表 运动智能手表 两周 京东￥2188 HUAWEI WATCH GT2 华为手表 运动智能手表 两周长续 京东￥1488 【直降300】华为智能手表Watch GT...

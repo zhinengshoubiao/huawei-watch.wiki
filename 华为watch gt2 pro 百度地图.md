@@ -1,0 +1,56 @@
+# 华为watch gt2 pro 百度地图
+
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与 - 手机吧...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9天前百度地图与华为再牵手..百度地图与华为再牵手 WATCH GT2 pro实现导航信息与手机同显￼中国新闻网11-02 12:04中国新闻网官方帐号关注继2020...
+## [华为WATCH GT2 Pro上线应用市场,可与百度地图、滴滴...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日目前华为WATCH GT2 Pro除了上线百度地图导航类APP之外,还引入了滴滴出行、Fit健身等众多APP,可以...
+## [华为watch gt2 pro与百度地图APP同屏 - 哔哩哔哩](https://www.zhihu.com/topic/21349805/top-answers) 
+
+4天前选择我的 点击设置 设备能力开放点开 里面就可以看到了 还有就是对各种问题,去运动健康里面绝对会有解决方案 所以多百度啊,仔细看看 ...
+## [华为WATCH GT2 Pro上线应用市场,可与百度地图、滴滴...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日目前华为WATCH GT2 Pro除了上线百度地图导航类APP之外,还引入了滴滴出行、Fit健身等众多APP,可以...
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+11月2日百度地图作为华为的长期合作伙伴,成为业内首家支持华为WATCH GT2 pro系列导航功能的地图厂商...
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9天前百度地图与华为再牵手..继2020年4月P40发布会上华为宣布与百度地图联合打造全球首个手机端车道级导航后,10月30日,华为2020年度旗舰新品发布会...
+## [华为WATCH GT2 Pro新增应用市场功能,可与百度地图等...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日而近期我也是在巧合之下入手了华为WATCH GT2 Pro这款产品,作为华为新发布的产品这款产品的进步...
+## [华为WATCH GT2 Pro新增应用市场功能,可与百度地图等APP联 ...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日而近期我也是在巧合之下入手了华为WATCH GT2 Pro这款产品,作为华为新发布的产品这款产品的进步...
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与_手机吧_百度贴吧](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年11月3日 百度地图与华为再牵手..百度地图与华为再牵手 WATCH GT2 pro实现导航信息与手机同显￼中国新闻网11-02 12:04中国新闻网官方帐号关注继2020年4月P40发...
+## [华为watch gt2 pro与百度地图APP同屏 - 哔哩哔哩](https://www.zhihu.com/topic/21349805/top-answers) 
+
+4天前 选择我的 点击设置 设备能力开放点开 里面就可以看到了 还有就是对各种问题,去运动健康里面绝对会有解决方案 所以多百度啊,仔细看看 ...
+## [华为WATCH GT2 Pro新增应用市场功能,可与百度地图等APP联动](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 那估计很多用户都会选择这好看又好用的产品,而近期我也是在巧合之下入手了华为WATCH GT2 Pro这款产品,作为华为新发布的产品这款产品的进步很大科技感爆棚,大家可以...
+## [华为WATCH GT2 Pro上线应用市场,可与百度地图、滴滴打车等APP联动...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 目前华为WATCH GT2 Pro除了上线百度地图导航类APP之外,还引入了滴滴出行、Fit健身等众多APP,可以通过华为运动健康APP自行安装、卸载管理,方便且快捷。 除了新增的亮点...
+## [华为WATCH GT2 Pro新增应用市场功能,可与百度地图等APP联动_运动](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 那估计很多用户都会选择这好看又好用的产品,而近期我也是在巧合之下入手了华为WATCH GT2 Pro这款产品,作为华为新发布的产品这款产品的进步很大科技感爆棚,大家可以...
+## [华为WATCH GT2 Pro上线应用市场,可与百度地图、滴滴打车等APP联动...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 华为绝对是目前市场占有最多,产品最有特色的厂商,这次的华为穿戴产品线再进行升级,推出了华为WATCH GT2 Pro系列产品,作为华为智能穿戴首款高端系列,那...
+## [华为WATCH GT2 Pro上线应用市场,可与百度地图、滴滴打车等APP联动...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 目前华为WATCH GT2 Pro除了上线百度地图导航类APP之外,还引入了滴滴出行、Fit健身等众多APP,可以通过华为运动健康APP自行安装、卸载管理,方便且快捷。
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与手机同显](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年11月2日 月30日,华为2020年度旗舰新品发布会上,华为智能手表WATCH GT2 pro全新发布,百度地图作为华为的长期合作伙伴,成为业内首家支持华为WATCH GT2 pro系列导航功能的地图...
+## [华为WATCH GT2 Pro新增应用市场功能,可与百度地图等APP联动](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 那估计很多用户都会选择这好看又好用的产品,而近期我也是在巧合之下入手了华为WATCH GT2 Pro这款产品,作为华为新发布的产品这款产品的进步很大科技感...
+## [百度地图与华为再牵手 WATCH GT2 pro实现导航信息与手机同显](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年11月2日 月30日,华为2020年度旗舰新品发布会上,华为智能手表WATCH GT2 pro全新发布,百度地图作为华为的长期合作伙伴,成为业内首家支持华为WATCH GT2 pro系列导...

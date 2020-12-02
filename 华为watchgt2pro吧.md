@@ -1,0 +1,56 @@
+# 华为watchgt2pro吧
+
+## [华为Watch GT 2 Pro【贴吧数码吧】 - 百度贴吧](https://www.zhihu.com/topic/21349805/top-answers) 
+
+8月16日华为Watch GT..华为Watch GT 2系列预计很快就会迎来一位新成员——-华为Watch GT 2 Pro。目前,这款新手表应经通过了NCC,FCC,马来西亚SIRIM...
+## [华为watch2Pro性能好还是watchgt性能好?两者有什么区别...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2楼: 同问```````` 3楼: PRO是智能手表，GT我研究了以下，应该是手表样式的高级...
+## [华为手表GT 2pro - 华为怎么样 - 手表 - 科技数码 - 数码](https://www.zhihu.com/topic/21349805/top-answers) 
+
+9天前30号发售的华为GT2 pro,找了好几天都没有货,今天终于买到手了,体验店预订真皮款3388元,没有优惠
+## [【开箱】华为watchgt2pro时尚款体验 - 哔哩哔哩 (゜ - ゜...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月31日【开箱】华为watchgt2pro时尚款体验 1035播放 · 1弹幕2020-10-31 00:28:54...
+## [华为watchgt2pro保时捷评测:规格不变,配有1.39英寸...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月31日华为watchgt2pro保时捷又是一款保时捷联名的新品,虽然它只是一款智能手表,但是它的功能还是非常的强大...
+## [华为智能手表watchgt2pro出来了,你觉得值吗? - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月30日华为智能手表watchgt2pro出来了,你觉得值吗? 关注问题写回答手表 华为Watch 华为Watch GT2 Pro 华为智能手表watchgt2pro出来了,你觉得值吗...
+## [华为watchgt2Pro将会升级鸿蒙系统 支持第三方APP - 虎扑](https://www.zhihu.com/topic/21349805/top-answers) 
+
+10月28日喝合渣的大爷 亮了(2) 唯一让我犹豫的就是gt2pro的显示帧率有点低,滑动不顺畅 9小时前 引用 查看评论(1) 蓝色笑忘输 亮了(0) 引用@喝...
+## [华为watchgt2pro与Gt2区别 - 有什么不同 - 迷你手机网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+昨天18:51华为watchgt2pro与Gt2都是华为最新推出的手表,那么这两款手机有什么不同?区别在哪?小编...
+## [华为watchgt2Pro为什么比2贵了那么多? - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+7天前 华为watchgt2Pro为什么比2贵了那么多? 关注问题写回答华为 华为手机 华为工作华为watchgt2Pro为什么比2贵了那么多?关注者3 被浏览15 ...
+## [华为watchgt2Pro将会升级鸿蒙系统 支持第三方APP_虎扑](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月28日 10小时前 引用 查看评论(2) 水河边草 亮了(1) 不错啊 10小时前 引用 喝合渣的大爷 亮了(2) 唯一让我犹豫的就是gt2pro的显示帧率有点低,滑动不顺畅 9小...
+## [华为watchgt2pro与Gt2区别-有什么不同 - 迷你手机网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+1天前 华为watchgt2pro与Gt2都是华为最新推出的手表,那么这两款手机有什么不同?区别在哪?小编为大家带来最新的手表测评对此感兴趣的小伙伴,快来看看吧。 一、参数对比...
+## [华为watchgt2pro保时捷测评_华为watchgt2pro保时捷功能-中国排行网](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 华为watchgt2pro保时捷又是一款保时捷联名的新品,虽然它只是一款智能手表,但是它的功能还是非常的强大的,而且有非常的监测功能和运动模式。这些功能到底能干什么呢?我...
+## [华为WatchGT2Pro-TechWeb领先的互联网消费互动媒体](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 华为WatchGT2Pro 的文章 华为WATCH GT2 Pro时尚款评测:再创颜值巅峰 你的健康生活它来守护 【TechWeb】时隔一周,华为Mate40系列国行版发布会在国内举办,Mate40...
+## [华为watchgt2pro保时捷评测:规格不变,配有1.39英寸OLED面板_维森...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 华为watchgt2pro保时捷又是一款保时捷联名的新品,虽然它只是一款智能手表,但是它的功能还是非常的强大的,而且有非常的监测功能和运动模式。这些功能到底能干什么呢?我...
+## [华为WatchGT2Pro体验:安卓终于有一款高端智能手表了 | 电脑报...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 虽然你们现在才看到这篇体验文章,但是刚刚发布的华为Watch GT2 Pro国行版,我已经用了一周了。 因为有解禁时间的限制,而且也要尽可能详细地体验这款产...
+## [华为发布WatchGT2 Pro](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 在华为Mate40系列新品中国区发布会上,华为发布WatchGT2Pro。据官方介绍,华为WatchGT2Pro拥有超100种运动模式,可以任意切换,新增滑雪、高尔夫模式;同时...
+## [【开箱】华为watchgt2pro时尚款体验_哔哩哔哩 (゜-゜)つロ 干杯...](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月31日 【开箱】华为watchgt2pro时尚款体验 1035播放 · 1弹幕2020-10-31 00:28:5421 12 8 1 稿件投诉 未经作者授权,禁止转载 -保时捷版开箱BV1B54y1r7db...
+## [华为智能手表watchgt2pro出来了,你觉得值吗? - 知乎](https://www.zhihu.com/topic/21349805/top-answers) 
+
+2020年10月30日 华为智能手表watchgt2pro出来了,你觉得值吗? 关注问题写回答手表 华为Watch 华为Watch GT2 Pro 华为智能手表watchgt2pro出来了,你觉得值吗? 它有什...
